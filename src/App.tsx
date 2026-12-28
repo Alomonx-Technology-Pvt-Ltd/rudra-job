@@ -4,10 +4,12 @@ import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { LegalModal } from './components/LegalModal'
 import { ScrollToTop } from './components/ScrollToTop'
+import { WelcomePopup } from './components/WelcomePopup'
 import { WhatsAppFab } from './components/WhatsAppFab'
 import { AboutPage } from './pages/AboutPage'
 import { ContactPage } from './pages/ContactPage'
 import { HomePage } from './pages/HomePage'
+import { ServiceDetailPage } from './pages/ServiceDetailPage'
 import { ServicesPage } from './pages/ServicesPage'
 import type { LegalDocKey } from './types/site'
 
@@ -23,12 +25,14 @@ export function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/services" element={<ServicesPage />} />
+          <Route path="/services/:slug" element={<ServiceDetailPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
       <Footer onOpenLegal={setLegalDoc} />
       <WhatsAppFab />
+      <WelcomePopup />
       <LegalModal docKey={legalDoc} onClose={() => setLegalDoc(null)} />
     </>
   )

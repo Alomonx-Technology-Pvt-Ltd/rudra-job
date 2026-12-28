@@ -106,6 +106,7 @@ export const VALUE_PILLARS: PillarItem[] = [
 
 export const SERVICES: ServiceItem[] = [
   {
+    slug: 'manpower-supply',
     number: '01',
     title: 'Manpower Supply',
     description:
@@ -115,8 +116,55 @@ export const SERVICES: ServiceItem[] = [
       'Aligned deployment across technical, operational, and general support functions.',
     tags: ['Skilled', 'Semi-Skilled', 'Unskilled'],
     icon: 'users',
+    heroImage: '/assets/hero-industrial.jpg',
+    heroImageAlt: 'Skilled Indian manufacturing worker in a modern production facility',
+    overview:
+      'Rudra Jobss OPC Pvt. Ltd. supplies dependable skilled, semi-skilled, and unskilled manpower tailored to your business requirements. Whether you need technical personnel, floor operators, warehouse hands, or general support staff, we help you align the right workforce to keep daily operations moving smoothly.',
+    inclusions: [
+      {
+        title: 'Skilled Workforce',
+        detail: 'Trained personnel aligned with specialized operational, technical, and supervisory duties.',
+      },
+      {
+        title: 'Semi-Skilled Workforce',
+        detail: 'Hands-on operational staff supporting production lines, dispatch, retail, and site tasks.',
+      },
+      {
+        title: 'Unskilled Workforce',
+        detail: 'Dependable general helpers and support manpower for day-to-day business requirements.',
+      },
+      {
+        title: 'Requirement-Based Deployment',
+        detail: 'Headcount and workforce profiles matched to your agreed scope, shift needs, and location.',
+      },
+    ],
+    idealFor: [
+      'Manufacturing & Industrial',
+      'Logistics & Warehousing',
+      'Construction & Infrastructure',
+      'Retail & E-commerce',
+      'Hotels & Hospitality',
+    ],
+    processNotes: [
+      {
+        step: '01',
+        title: 'Share Workforce Brief',
+        detail: 'Outline required skill category, team size, work location, and reporting schedule.',
+      },
+      {
+        step: '02',
+        title: 'Candidate Alignment',
+        detail: 'We identify suitable personnel matching your specified business requirements.',
+      },
+      {
+        step: '03',
+        title: 'Deployment & Coordination',
+        detail: 'Coordinated joining and ongoing workforce support based on agreed service scope.',
+      },
+    ],
   },
   {
+    slug: 'recruitment-and-placement',
     number: '02',
     title: 'Recruitment & Placement',
     description:
@@ -126,8 +174,55 @@ export const SERVICES: ServiceItem[] = [
       'Structured candidate shortlisting so your team interviews only relevant applicants.',
     tags: ['Sourcing', 'Screening', 'Interviews'],
     icon: 'search',
+    heroImage: '/assets/process-screening.jpg',
+    heroImageAlt: 'Recruiter interviewing a job candidate across an office desk',
+    overview:
+      'Finding suitable talent takes focused time and coordination. Our Recruitment & Placement service supports organizations end-to-end — from candidate sourcing and initial screening to interview scheduling and hiring coordination — so your managers can focus on final selection and core operations.',
+    inclusions: [
+      {
+        title: 'Candidate Sourcing',
+        detail: 'Targeted sourcing of applicants aligned to your role description and experience criteria.',
+      },
+      {
+        title: 'Profile Screening',
+        detail: 'Initial review of candidate profiles to filter applicants who match your requirements.',
+      },
+      {
+        title: 'Interview Coordination',
+        detail: 'Scheduling and follow-ups between your hiring team and shortlisted candidates.',
+      },
+      {
+        title: 'Placement Support',
+        detail: 'Coordinated offer follow-through and joining communication for selected candidates.',
+      },
+    ],
+    idealFor: [
+      'Corporate & IT Companies',
+      'Retail & E-commerce',
+      'Healthcare & Hospitals',
+      'Educational Institutions',
+      'Manufacturing & Industrial',
+    ],
+    processNotes: [
+      {
+        step: '01',
+        title: 'Role Definition',
+        detail: 'Understand your open positions, qualifications, role responsibilities, and timeline.',
+      },
+      {
+        step: '02',
+        title: 'Shortlist & Screen',
+        detail: 'Present screened candidates aligned to the job scope for faster review.',
+      },
+      {
+        step: '03',
+        title: 'Interviews & Onboarding',
+        detail: 'Coordinate interview slots and assist smoothly until candidate joining.',
+      },
+    ],
   },
   {
+    slug: 'payroll-management',
     number: '03',
     title: 'Payroll Management',
     description: 'Salary processing, payslip preparation and payroll administration.',
@@ -136,8 +231,55 @@ export const SERVICES: ServiceItem[] = [
       'Consistent monthly disbursement support with clear payslips and records.',
     tags: ['Salaries', 'Payslips', 'Admin'],
     icon: 'payroll',
+    heroImage: '/assets/hero-corporate.jpg',
+    heroImageAlt: 'Corporate team handling office administration on laptops',
+    overview:
+      'Managing recurring salaries and payroll documentation can pull valuable attention away from business growth. Our Payroll Management service simplifies monthly salary processing, payslip preparation, and routine payroll administration in line with your agreed service scope.',
+    inclusions: [
+      {
+        title: 'Salary Processing',
+        detail: 'Organized calculation and processing support for recurring workforce payroll cycles.',
+      },
+      {
+        title: 'Payslip Preparation',
+        detail: 'Clear, structured payslip generation for covered employees each pay period.',
+      },
+      {
+        title: 'Payroll Administration',
+        detail: 'Day-to-day coordination of attendance inputs, payout schedules, and adjustments.',
+      },
+      {
+        title: 'Structured Records',
+        detail: 'Clean documentation maintained to support internal review and payroll clarity.',
+      },
+    ],
+    idealFor: [
+      'Corporate & IT Companies',
+      'Manufacturing & Industrial',
+      'Retail & E-commerce',
+      'Healthcare & Hospitals',
+      'Educational Institutions',
+    ],
+    processNotes: [
+      {
+        step: '01',
+        title: 'Payroll Setup',
+        detail: 'Align employee roster, salary structure, and monthly cut-off schedule.',
+      },
+      {
+        step: '02',
+        title: 'Processing & Review',
+        detail: 'Compile attendance inputs and prepare accurate salary sheets and payslips.',
+      },
+      {
+        step: '03',
+        title: 'Monthly Support',
+        detail: 'Ongoing administration and prompt coordination for payroll queries.',
+      },
+    ],
   },
   {
+    slug: 'staff-management',
     number: '04',
     title: 'Staff Management',
     description:
@@ -147,8 +289,55 @@ export const SERVICES: ServiceItem[] = [
       'Organized documentation, attendance tracking, and day-to-day HR assistance.',
     tags: ['Records', 'Attendance', 'Leave Admin'],
     icon: 'calendar',
+    heroImage: '/assets/process-requirement.jpg',
+    heroImageAlt: 'Professionals reviewing staff records and documents at an office desk',
+    overview:
+      'Reliable workforce operations depend on well-maintained records and steady coordination. Our Staff Management service handles employee documentation, attendance coordination, leave administration, and practical workforce support so your internal teams stay organized.',
+    inclusions: [
+      {
+        title: 'Employee Records',
+        detail: 'Organized maintenance of joining details and routine workforce documentation.',
+      },
+      {
+        title: 'Attendance Coordination',
+        detail: 'Regular tracking and consolidation of attendance inputs across teams and shifts.',
+      },
+      {
+        title: 'Leave Administration',
+        detail: 'Structured recording and coordination of employee leave requests and balances.',
+      },
+      {
+        title: 'Workforce Support',
+        detail: 'Dependable point-of-contact assistance for day-to-day staff coordination.',
+      },
+    ],
+    idealFor: [
+      'Corporate & IT Companies',
+      'Educational Institutions',
+      'Healthcare & Hospitals',
+      'Hotels & Hospitality',
+      'Retail & E-commerce',
+    ],
+    processNotes: [
+      {
+        step: '01',
+        title: 'Roster Alignment',
+        detail: 'Review staff count, department structure, and tracking requirements.',
+      },
+      {
+        step: '02',
+        title: 'Routine Coordination',
+        detail: 'Maintain ongoing records, attendance logs, and leave updates cleanly.',
+      },
+      {
+        step: '03',
+        title: 'Ongoing Assistance',
+        detail: 'Coordinate workforce needs smoothly based on your agreed scope.',
+      },
+    ],
   },
   {
+    slug: 'contract-staffing',
     number: '05',
     title: 'Contract Staffing',
     description:
@@ -158,8 +347,55 @@ export const SERVICES: ServiceItem[] = [
       'Flexible staffing arrangements that scale cleanly with project timelines.',
     tags: ['Temporary', 'Project-Based', 'Ongoing'],
     icon: 'briefcase',
+    heroImage: '/assets/hero-logistics.jpg',
+    heroImageAlt: 'Warehouse staff coordinating inventory along orange storage racks',
+    overview:
+      'Workforce demand often shifts across project milestones, seasonal surges, or ongoing operational contracts. Our Contract Staffing service provides flexible temporary and contractual staffing options so businesses can scale teams responsibly without unnecessary friction.',
+    inclusions: [
+      {
+        title: 'Temporary Staffing',
+        detail: 'Short-term workforce support for seasonal demand, events, or immediate gaps.',
+      },
+      {
+        title: 'Project-Based Teams',
+        detail: 'Contractual staffing aligned to defined project phases, sites, and deliverables.',
+      },
+      {
+        title: 'Ongoing Contractual Support',
+        detail: 'Longer-term contractual personnel integrated into regular business operations.',
+      },
+      {
+        title: 'Flexible Scaling',
+        detail: 'Adapt staffing capacity up or down through agreed contractual arrangements.',
+      },
+    ],
+    idealFor: [
+      'Construction & Infrastructure',
+      'Logistics & Warehousing',
+      'Manufacturing & Industrial',
+      'Retail & E-commerce',
+      'Corporate & IT Companies',
+    ],
+    processNotes: [
+      {
+        step: '01',
+        title: 'Define Project Scope',
+        detail: 'Clarify duration, role mix, shift timings, and contractual requirements.',
+      },
+      {
+        step: '02',
+        title: 'Match & Deploy',
+        detail: 'Source and coordinate suitable contractual staff for your timeline.',
+      },
+      {
+        step: '03',
+        title: 'Support & Renew',
+        detail: 'Coordinate attendance, administration, and extensions as needs evolve.',
+      },
+    ],
   },
   {
+    slug: 'facility-management',
     number: '06',
     title: 'Facility Management',
     description:
@@ -169,8 +405,59 @@ export const SERVICES: ServiceItem[] = [
       'Dependable on-site support personnel keeping commercial spaces running smoothly.',
     tags: ['Housekeeping', 'Support Staff', 'Operations'],
     icon: 'building',
+    heroImage: '/assets/hero-hospitality.jpg',
+    heroImageAlt: 'Welcoming front-desk and facility support staff in a modern lobby',
+    overview:
+      'A clean, well-supported workplace helps every team and visitor feel welcome. Our Facility Management service supplies trained housekeeping and operational support staff for corporate offices, commercial buildings, institutions, and hospitality environments.',
+    inclusions: [
+      {
+        title: 'Housekeeping Staff',
+        detail: 'Dedicated personnel maintaining cleanliness and orderly upkeep of workspaces.',
+      },
+      {
+        title: 'Operational Support Staff',
+        detail: 'On-site utility and facility helpers assisting daily office and building routines.',
+      },
+      {
+        title: 'Commercial & Office Spaces',
+        detail: 'Staffing suited for offices, lobbies, clinics, campuses, and shared business facilities.',
+      },
+      {
+        title: 'Shift-Aligned Coverage',
+        detail: 'Staff scheduling coordinated around your operating hours and agreed service scope.',
+      },
+    ],
+    idealFor: [
+      'Hotels & Hospitality',
+      'Healthcare & Hospitals',
+      'Corporate & IT Companies',
+      'Educational Institutions',
+      'Retail & E-commerce',
+    ],
+    processNotes: [
+      {
+        step: '01',
+        title: 'Facility Walkthrough Brief',
+        detail: 'Understand premises size, service areas, and preferred duty timings.',
+      },
+      {
+        step: '02',
+        title: 'Staff Assignment',
+        detail: 'Assign suitable housekeeping and operational support personnel.',
+      },
+      {
+        step: '03',
+        title: 'Ongoing Coordination',
+        detail: 'Maintain steady attendance and operational support within agreed scope.',
+      },
+    ],
   },
 ]
+
+export function getServiceBySlug(slug: string | undefined): ServiceItem | undefined {
+  if (!slug) return undefined
+  return SERVICES.find((s) => s.slug === slug)
+}
 
 export const SERVICE_OPTIONS: string[] = [
   ...SERVICES.map((s) => s.title),

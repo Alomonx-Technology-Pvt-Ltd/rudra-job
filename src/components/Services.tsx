@@ -1,4 +1,4 @@
-import { useNavigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { SERVICES } from '../data/siteData'
 import { ServiceIcon } from './Icons'
 import { Reveal } from './Reveal'
@@ -25,12 +25,7 @@ export function Services({
   ctaTo = '/contact',
   compactTop = false,
 }: ServicesProps) {
-  const navigate = useNavigate()
   const displayedServices = limit ? SERVICES.slice(0, limit) : SERVICES
-
-  const handleRequest = (serviceTitle: string) => {
-    navigate(`/contact?service=${encodeURIComponent(serviceTitle)}`)
-  }
 
   return (
     <section
@@ -61,15 +56,25 @@ export function Services({
               <div className="service-panel-left">
                 <div>
                   <span className="service-num">{service.number}</span>
-                  <h3>{service.title}</h3>
+                  <h3>
+                    <Link to={`/services/${service.slug}`} className="service-title-link">
+                      {service.title}
+                    </Link>
+                  </h3>
                   <p>{service.description}</p>
                 </div>
-                <div>
+                <div className="service-card-actions">
                   <RollButton
-                    label="Request Service"
+                    to={`/services/${service.slug}`}
+                    label="View Details"
                     variant="dark"
-                    onClick={() => handleRequest(service.title)}
                   />
+                  <Link
+                    to={`/contact?service=${encodeURIComponent(service.title)}`}
+                    className="service-quick-link"
+                  >
+                    Request Service
+                  </Link>
                 </div>
               </div>
 

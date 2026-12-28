@@ -37,7 +37,19 @@ export interface PillarItem {
   description: string
 }
 
+export interface ServiceInclusionItem {
+  title: string
+  detail: string
+}
+
+export interface ServiceStepItem {
+  step: string
+  title: string
+  detail: string
+}
+
 export interface ServiceItem {
+  slug: string
   number: string
   title: string
   description: string
@@ -45,6 +57,12 @@ export interface ServiceItem {
   panelDescription: string
   tags: string[]
   icon: ServiceIconKey
+  heroImage: string
+  heroImageAlt: string
+  overview: string
+  inclusions: ServiceInclusionItem[]
+  idealFor: string[]
+  processNotes: ServiceStepItem[]
 }
 
 export interface IndustryItem {
