@@ -80,6 +80,18 @@ function CopyButton({ value, label }: { value: string; label: string }) {
   )
 }
 
+function formatEnquiryMessage(data: EnquiryFormValues): string {
+  return [
+    'Employer Enquiry — Rudra Jobss OPC Pvt. Ltd.',
+    `Name: ${data.name}`,
+    `Company Name: ${data.company}`,
+    `Mobile Number: ${data.mobile}`,
+    `Email: ${data.email}`,
+    `Required Service: ${data.service}`,
+    `Message: ${data.message}`,
+  ].join('\n')
+}
+
 export function ContactSection() {
   const [searchParams] = useSearchParams()
   const requestedService = searchParams.get('service') ?? ''
@@ -89,6 +101,7 @@ export function ContactSection() {
   }))
   const [errors, setErrors] = useState<FieldErrors>({})
   const [submitted, setSubmitted] = useState<EnquiryFormValues | null>(null)
+  const [popupBlocked, setPopupBlocked] = useState(false)
   const nameInputRef = useRef<HTMLInputElement>(null)
 
   useEffect(() => {
@@ -151,19 +164,15 @@ export function ContactSection() {
     setErrors({})
     setValues(cleaned)
     setSubmitted(cleaned)
+
+    // Open WhatsApp synchronously inside the submit gesture to avoid popup blockers
+    const message = formatEnquiryMessage(cleaned)
+    const waUrl = buildWhatsAppUrl(message)
+    const opened = window.open(waUrl, '_blank', 'noopener,noreferrer')
+    setPopupBlocked(!opened)
   }
 
-  const formattedSummary = submitted
-    ? [
-        'Employer Enquiry — Rudra Jobss OPC Pvt. Ltd.',
-        `Name: ${submitted.name}`,
-        `Company Name: ${submitted.company}`,
-        `Mobile Number: ${submitted.mobile}`,
-        `Email: ${submitted.email}`,
-        `Required Service: ${submitted.service}`,
-        `Message: ${submitted.message}`,
-      ].join('\n')
-    : ''
+  const formattedSummary = submitted ? formatEnquiryMessage(submitted) : ''
 
   const directWaUrl = buildWhatsAppUrl(
     'Hello Ravi Sir, I am reaching out regarding manpower services at Rudra Jobss.',
@@ -262,8 +271,8 @@ export function ContactSection() {
             <div className="form-card-head">
               <h3>Employer Enquiry Form</h3>
               <p>
-                Share your staffing requirement below. Once verified, you can send it straight to{' '}
-                {COMPANY_INFO.contactPerson} via WhatsApp or Email.
+                Fill in your staffing requirement below — submitting opens WhatsApp directly with
+                your enquiry pre-filled for {COMPANY_INFO.contactPerson}.
               </p>
             </div>
 
@@ -367,15 +376,16 @@ export function ContactSection() {
 
                 <div className="form-submit-row">
                   <p className="form-note">
-                    Direct handoff: submits directly through WhatsApp or Email so no enquiry is
-                    lost.
+                    Submits directly to WhatsApp ({COMPANY_INFO.phoneDisplay}) with your full
+                    enquiry ready to send.
                   </p>
                   <RollButton
                     type="submit"
-                    label="Prepare Enquiry"
-                    hoverLabel="Send Enquiry"
-                    variant="dark"
+                    label="Send on WhatsApp"
+                    hoverLabel="Open WhatsApp"
+                    variant="wa"
                     size="lg"
+                    withIcon={false}
                   />
                 </div>
               </form>
@@ -383,13 +393,17 @@ export function ContactSection() {
               <div className="form-success" role="status" aria-live="polite">
                 <span className="form-success-badge">
                   <CheckIcon size={14} />
-                  Ready to Send
+                  {popupBlocked ? 'Ready to Send' : 'WhatsApp Opened'}
                 </span>
-                <h4>Your enquiry summary is ready</h4>
+                <h4>
+                  {popupBlocked
+                    ? 'Tap below to open WhatsApp'
+                    : 'Your enquiry opened in WhatsApp'}
+                </h4>
                 <p>
-                  Choose WhatsApp or Email below to send these details directly to{' '}
-                  {COMPANY_INFO.contactPerson} at Rudra Jobss (office hours:{' '}
-                  {COMPANY_INFO.officeHoursShort}).
+                  {popupBlocked
+                    ? `Your browser blocked the automatic tab. Click "Open WhatsApp" below to send your enquiry to ${COMPANY_INFO.contactPerson} (${COMPANY_INFO.officeHoursShort}).`
+                    : `Press Send inside WhatsApp to deliver this message to ${COMPANY_INFO.contactPerson} (${COMPANY_INFO.officeHoursShort}), or send a copy via Email below.`}
                 </p>
                 <div className="summary-box">{formattedSummary}</div>
                 <div className="success-actions">
@@ -397,7 +411,7 @@ export function ContactSection() {
                     href={buildWhatsAppUrl(formattedSummary)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    label="Send via WhatsApp"
+                    label={popupBlocked ? 'Open WhatsApp' : 'Open WhatsApp Again'}
                     variant="wa"
                     withIcon={false}
                   />
@@ -414,7 +428,10 @@ export function ContactSection() {
                     label="Edit Details"
                     variant="outline"
                     withIcon={false}
-                    onClick={() => setSubmitted(null)}
+                    onClick={() => {
+                      setSubmitted(null)
+                      setPopupBlocked(false)
+                    }}
                   />
                 </div>
               </div>
