@@ -3,6 +3,7 @@ import { CTABanner } from '../components/CTABanner'
 import { FAQ } from '../components/FAQ'
 import { Hero } from '../components/Hero'
 import { Industries } from '../components/Industries'
+import { PlacementGallery } from '../components/PlacementGallery'
 import { Services } from '../components/Services'
 
 export function HomePage() {
@@ -24,6 +25,7 @@ export function HomePage() {
       />
       <Industries />
       <CTABanner />
+      <PlacementGallery />
       <FAQ />
     </>
   )

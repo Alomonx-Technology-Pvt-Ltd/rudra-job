@@ -1,5 +1,6 @@
 import type {
   FaqItem,
+  GalleryItem,
   IndustryItem,
   LegalDoc,
   LegalDocKey,
@@ -539,6 +540,34 @@ export const PROCESS_STEPS: ProcessStepItem[] = [
       'Structured onboarding followed by attendance coordination, payroll administration, and ongoing workforce support.',
     image: '/assets/process-deployment.jpg',
     alt: 'Manager welcoming a newly selected candidate with a handshake in an office',
+  },
+]
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  {
+    id: '102-services',
+    image: '/assets/gallery-102-services.jpg',
+    alt: 'Placed candidates in 102 services standing together at the Rudra Jobss office',
+    tag: 'Placement',
+    title: 'Placed Candidates in 102 Services',
+    subtitle: 'Rudra Jobss successful candidate placement',
+  },
+  {
+    id: 'satyam-shivam-sundaram',
+    image: '/assets/gallery-college-placement.jpg',
+    alt: 'Students and recruiters at Mega Placement drive hosted by Satyam Shivam Sundaram Group of Institutions in association with Anudip Foundation',
+    tag: 'College Placement',
+    title: 'College Placement — Satyam Shivam Sundaram',
+    subtitle: 'Mega Placement in association with Anudip Foundation',
+    objectPosition: 'center 72%',
+  },
+  {
+    id: 'anudip-mega-job-fair',
+    image: '/assets/gallery-mega-job-fair.jpg',
+    alt: 'Rudra Jobss team participating at the Mega Job Fair organised by Anudip Foundation in Patna',
+    tag: 'Mega Job Fair',
+    title: 'Mega Job Fair — Anudip Foundation',
+    subtitle: 'Rudra Jobss participation at Mega Job Drive, Patna',
   },
 ]
 

@@ -31,6 +31,16 @@ export interface MarqueeCardItem {
   caption: string
 }
 
+export interface GalleryItem {
+  id: string
+  image: string
+  alt: string
+  tag: string
+  title: string
+  subtitle: string
+  objectPosition?: string
+}
+
 export interface PillarItem {
   index: string
   title: string
