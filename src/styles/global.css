@@ -2254,27 +2254,8 @@ button {
 }
 
 .footer-copyright {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 6px 10px;
-}
-
-@media (min-width: 768px) {
-  .footer-copyright {
-    justify-content: flex-start;
-  }
-}
-
-.footer-sep {
-  opacity: 0.38;
-}
-
-@media (max-width: 520px) {
-  .footer-sep {
-    display: none;
-  }
+  margin: 0;
+  line-height: 1.5;
 }
 
 .footer-credit-link {

@@ -96,17 +96,14 @@ export function Footer({ onOpenLegal }: FooterProps) {
 
         <div className="footer-bottom">
           <p className="footer-copyright">
-            {COMPANY_INFO.copyright}
-            <span className="footer-sep" aria-hidden="true">
-              |
-            </span>
+            Developed by{' '}
             <a
               href="https://alomonx.com"
               target="_blank"
               rel="noopener noreferrer"
               className="footer-credit-link"
             >
-              developed by Alomonx-Technology-Pvt-Ltd
+              Alomonx Technology Pvt. Ltd.
             </a>
           </p>
           <div className="footer-legal-links">
