@@ -95,7 +95,20 @@ export function Footer({ onOpenLegal }: FooterProps) {
         </div>
 
         <div className="footer-bottom">
-          <p>{COMPANY_INFO.copyright}</p>
+          <p className="footer-copyright">
+            {COMPANY_INFO.copyright}
+            <span className="footer-sep" aria-hidden="true">
+              |
+            </span>
+            <a
+              href="https://alomonx.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-credit-link"
+            >
+              developed by Alomonx-Technology-Pvt-Ltd
+            </a>
+          </p>
           <div className="footer-legal-links">
             <button type="button" onClick={() => onOpenLegal('privacy')}>
               Privacy Policy
