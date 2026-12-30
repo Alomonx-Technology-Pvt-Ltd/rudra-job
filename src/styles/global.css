@@ -2523,19 +2523,24 @@ button {
 .faq-band {
   background: var(--neutral-surface);
   border-radius: var(--radius-2xl);
-  margin: 0 12px;
+  margin: 32px 12px 0;
   padding: 64px 0;
 }
 
 @media (min-width: 768px) {
   .faq-band {
-    margin: 0 20px;
+    margin: 36px 20px 0;
   }
 }
 
 @media (min-width: 1024px) {
   .faq-band {
+    margin-top: 48px;
     padding: 88px 0;
+  }
+  .faq-intro-col {
+    position: sticky;
+    top: calc(var(--header-height) + 28px);
   }
 }
 

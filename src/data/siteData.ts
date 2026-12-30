@@ -544,29 +544,51 @@ export const PROCESS_STEPS: ProcessStepItem[] = [
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
-    question: 'What services does Rudra Jobss provide?',
+    question: 'What services does RUDRA JOBSS OPC PRIVATE LIMITED provide?',
     answer:
-      'We provide Manpower Supply (skilled, semi-skilled, and unskilled), Recruitment & Placement, Payroll Management, Staff Management, Contract Staffing, and Facility Management services based on agreed business requirements.',
+      'We provide manpower supply, recruitment, staffing, and workforce management solutions.',
   },
   {
-    question: 'What staffing models are available for employers?',
+    question: 'Do you provide manpower for businesses?',
     answer:
-      'We offer flexible permanent, temporary, and contractual workforce options tailored for both project-based and ongoing operational needs.',
+      'Yes, we provide skilled, semi-skilled, and unskilled manpower as per business requirements.',
   },
   {
-    question: 'Which industries do you support?',
-    answer:
-      'We aim to support Manufacturing & Industrial, Corporate & IT Companies, Retail & E-commerce, Hotels & Hospitality, Healthcare & Hospitals, Construction & Infrastructure, Logistics & Warehousing, and Educational Institutions.',
+    question: 'Can you help companies with bulk hiring?',
+    answer: 'Yes, we support bulk recruitment for various industries and business sectors.',
   },
   {
-    question: 'How can I request manpower or contact your office?',
-    answer:
-      'Fill out the Employer Enquiry Form above to prepare and send your requirement directly via WhatsApp or Email, or contact Ravi Sir directly on 9835604441 or hr.rudrajobss@gmail.com.',
+    question: 'Do you provide permanent and temporary staffing?',
+    answer: 'Yes, we offer permanent, temporary, and contractual staffing solutions.',
   },
   {
-    question: 'What are your office hours and address?',
+    question: 'How can a company hire through RUDRA JOBSS?',
+    answer: 'Companies can contact us with their hiring requirements to get suitable candidates.',
+  },
+  {
+    question: 'Do you help candidates find jobs?',
     answer:
-      'Our office hours are 12:00 PM to 4:00 PM. You can visit us at Tara Market, Hartali More, Back of Mobile World Shop, Near Indira Bhawan, Pin Code – 800023.',
+      'Yes, we connect job seekers with suitable employment opportunities based on their skills and experience.',
+  },
+  {
+    question: 'Which industries do you serve?',
+    answer:
+      'We serve multiple industries, including IT, education, retail, manufacturing, hospitality, and more.',
+  },
+  {
+    question: 'Can you provide manpower for short-term projects?',
+    answer:
+      'Yes, we offer flexible workforce solutions for short-term and project-based requirements.',
+  },
+  {
+    question: 'How do you select suitable candidates?',
+    answer:
+      'We screen candidates based on qualifications, skills, experience, and job requirements.',
+  },
+  {
+    question: 'How can I contact RUDRA JOBSS for recruitment or manpower services?',
+    answer:
+      "You can contact our team through our website's contact form, phone, or email for assistance.",
   },
 ]
 

@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { CTABanner } from '../components/CTABanner'
+import { FAQ } from '../components/FAQ'
 import { Hero } from '../components/Hero'
 import { Industries } from '../components/Industries'
 import { Services } from '../components/Services'
@@ -23,6 +24,7 @@ export function HomePage() {
       />
       <Industries />
       <CTABanner />
+      <FAQ />
     </>
   )
 }

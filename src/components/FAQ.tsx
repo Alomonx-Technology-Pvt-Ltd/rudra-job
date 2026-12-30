@@ -4,7 +4,12 @@ import { ChevronDownIcon } from './Icons'
 import { Reveal } from './Reveal'
 import { RollButton } from './RollButton'
 
-export function FAQ() {
+interface FAQProps {
+  ctaLabel?: string
+  ctaTo?: string
+}
+
+export function FAQ({ ctaLabel = 'Contact Us', ctaTo = '/contact' }: FAQProps) {
   const [openIndex, setOpenIndex] = useState<number>(0)
 
   const toggle = (idx: number) => {
@@ -15,12 +20,12 @@ export function FAQ() {
     <section className="section-space faq-band" id="faq">
       <div className="container">
         <div className="faq-grid">
-          <Reveal>
+          <Reveal className="faq-intro-col">
             <span className="eyebrow-pill eyebrow-pill--white">FAQ</span>
             <h2 className="section-title" style={{ marginBottom: 28 }}>
-              Common Questions &amp; Clear Answers
+              Frequently Asked Questions (FAQs)
             </h2>
-            <RollButton to="/services" label="Explore Services" variant="dark" size="lg" />
+            <RollButton to={ctaTo} label={ctaLabel} variant="dark" size="lg" />
           </Reveal>
 
           <Reveal className="faq-list">
@@ -36,7 +41,9 @@ export function FAQ() {
                     aria-controls={panelId}
                     onClick={() => toggle(idx)}
                   >
-                    <span>{item.question}</span>
+                    <span>
+                      {idx + 1}. {item.question}
+                    </span>
                     <span className="faq-chevron" aria-hidden="true">
                       <ChevronDownIcon size={18} />
                     </span>

@@ -16,7 +16,7 @@ export function ContactPage() {
         subtitle="Contact us for manpower requirements, recruitment, payroll and workforce management services."
       />
       <ContactSection />
-      <FAQ />
+      <FAQ ctaLabel="Explore Services" ctaTo="/services" />
     </>
   )
 }
